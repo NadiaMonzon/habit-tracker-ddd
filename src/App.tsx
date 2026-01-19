@@ -1,8 +1,8 @@
 import './App.css'
-import LandingPage from './habits/ui/components/LandingPage'
+import DashboardPage from './habits/ui/components/Dashboard'
 
 function App() {
-  return <LandingPage />
+  return <DashboardPage />
 }
 
 export default App
